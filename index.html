@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BeeBUZZ Voice Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div style="display: flex; align-items: center; gap: 12px">
+          <div class="logo-circle">🐝</div>
+          <div>
+            <h1>BeeBUZZ</h1>
+            <p class="subtitle">Telugu + English Voice Assistant</p>
+          </div>
+        </div>
+        <div class="header-right">
+          <strong>How to use</strong>
+          <span>1. Click the red mic button</span>
+          <span>2. Talk in Telugu + English (no wake word needed)</span>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="status-card">
+          <div class="status-row">
+            <span class="label">Assistant Status</span>
+            <span id="status-indicator" class="status-pill idle">Idle</span>
+          </div>
+          <div class="status-row">
+            <span class="label">Detected Mood</span>
+            <span id="mood-indicator" class="mood-pill neutral">Neutral</span>
+          </div>
+        </section>
+
+        <section class="chat-card">
+          <div id="chat-log" class="chat-log">
+            <!-- Messages will be appended here -->
+          </div>
+
+          <div class="input-row">
+            <button id="mic-btn" class="mic-btn" title="Click and start talking">
+              <span id="mic-icon">🎤</span>
+            </button>
+            <input
+              id="text-input"
+              type="text"
+              placeholder="Type or speak in Telugu + English... (e.g., 'remind me in 2 minutes to drink water')"
+            />
+            <button id="send-btn" class="send-btn">Send</button>
+          </div>
+
+          <p class="hint">
+            Try commands like:
+            <code>What is the time?</code>,
+            <code>Set a reminder in 2 minutes to drink water</code>,
+            <code>Open Google</code>,
+            <code>Tell me a joke</code>
+          </p>
+        </section>
+
+        <section class="reminder-card">
+          <h2>Reminders</h2>
+          <ul id="reminder-list" class="reminder-list">
+            <!-- Reminders will appear here -->
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

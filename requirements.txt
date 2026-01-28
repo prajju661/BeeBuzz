@@ -1,0 +1,6 @@
+flask==3.0.3
+flask-cors==4.0.1
+textblob==0.18.0.post0
+speechrecognition==3.10.4
+pyttsx3==2.90
+
